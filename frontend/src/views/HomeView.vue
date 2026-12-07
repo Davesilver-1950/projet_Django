@@ -34,7 +34,7 @@
         <li><strong>Authentification (Sandra)</strong> — Comptes, rôles et sécurité JWT</li>
         <li><strong>Réseau (Serena)</strong> — Points, tronçons, congestion, fermeture/réouverture</li>
         <li><strong>Flotte & Colis (Daphné)</strong> — Véhicules, livreurs, points de livraison, colis</li>
-        <li><strong>Tournées (Larue)</strong> — Planification, étapes ordonnées et vue livreur mobile</li>
+        <li><strong>Tournées (Mary)</strong> — Planification, étapes ordonnées et vue livreur mobile</li>
       </ul>
     </div>
   </section>
