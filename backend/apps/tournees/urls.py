@@ -1,4 +1,12 @@
-"""Routes tournées (Larue implémentera création atomique, étapes, vue livreur et T8)."""
+"""Routes REST des tournées."""
+
+from django.urls import path
+
+from apps.tournees.views import TourneeCreationView, TourneeDetailView
 
 app_name = "tournees"
-urlpatterns = []
+
+urlpatterns = [
+    path("", TourneeCreationView.as_view(), name="tournee-create"),
+    path("<int:pk>/", TourneeDetailView.as_view(), name="tournee-detail"),
+]

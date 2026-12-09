@@ -1,7 +1,7 @@
 """Modèles des tournées et étapes ordonnées (contrat partagé — Larue)."""
 
 from django.db import models
-from apps.flotte.models import Livreur, Vehicule
+from apps.flotte.models import Colis, Livreur, Vehicule
 from apps.reseau.models import PointRoutier, TronconRoutier
 
 
@@ -39,6 +39,12 @@ class Tournee(models.Model):
         on_delete=models.PROTECT,
         related_name="tournees",
         verbose_name="livreur",
+    )
+    colis = models.ManyToManyField(
+        Colis,
+        blank=True,
+        related_name="tournees",
+        verbose_name="colis transportés",
     )
     critere = models.CharField(
         "critère d'optimisation",
