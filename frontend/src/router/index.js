@@ -3,7 +3,6 @@ import HomeView from "../views/HomeView.vue";
 import ItinerairesView from "../views/ItinerairesView.vue";
 import LoginView from "../views/LoginView.vue";
 import ModulePlaceholderView from "../views/ModulePlaceholderView.vue";
-import UtilisateursView from "../views/UtilisateursView.vue";
 
 const routes = [
   { path: "/", name: "home", component: HomeView },
@@ -17,7 +16,7 @@ const routes = [
   {
     path: "/reseau",
     name: "reseau",
-    component: ModulePlaceholderView,
+    component: ReseauView,
     meta: {
       requiresAuth: true,
       title: "Réseau routier fictif",
@@ -43,8 +42,8 @@ const routes = [
     meta: {
       requiresAuth: true,
       title: "Tournées et étapes",
-      owner: "Larue",
-      branch: "feat/larue-tournees",
+      owner: "Mary",
+      branch: "feat/mary-tournees",
     },
   },
   {
